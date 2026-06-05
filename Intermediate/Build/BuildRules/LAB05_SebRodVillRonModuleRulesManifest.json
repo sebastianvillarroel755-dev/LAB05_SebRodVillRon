@@ -1,0 +1,8 @@
+{
+	"SourceFiles": [
+		"D:\\labcurso\\LAB05_SebRodVillRon\\Source\\LAB05_SebRodVillRon\\LAB05_SebRodVillRon.Build.cs",
+		"D:\\labcurso\\LAB05_SebRodVillRon\\Source\\LAB05_SebRodVillRon.Target.cs",
+		"D:\\labcurso\\LAB05_SebRodVillRon\\Source\\LAB05_SebRodVillRonEditor.Target.cs"
+	],
+	"EngineVersion": "4.27.2"
+}

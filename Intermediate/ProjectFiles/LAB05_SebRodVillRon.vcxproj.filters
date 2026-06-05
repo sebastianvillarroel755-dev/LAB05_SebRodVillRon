@@ -1,0 +1,87 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <None Include="..\..\LAB05_SebRodVillRon.uproject" />
+    <Filter Include="Source">
+      <UniqueIdentifier>{EBAFC86E-B58A-4627-B6C0-3DF0DF800F1D}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Source\LAB05_SebRodVillRon.Target.cs">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="..\..\Source\LAB05_SebRodVillRonEditor.Target.cs">
+      <Filter>Source</Filter>
+    </None>
+    <Filter Include="Config">
+      <UniqueIdentifier>{05B626EB-807B-4BC2-9511-04045631C884}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Config\DefaultEditor.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultEditorPerProjectUserSettings.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultEngine.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultGame.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultInput.ini">
+      <Filter>Config</Filter>
+    </None>
+    <Filter Include="Source\LAB05_SebRodVillRon">
+      <UniqueIdentifier>{D7C6514D-D4E4-4776-AC9F-FCAAE63ED9D9}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Source\LAB05_SebRodVillRon\LAB05_SebRodVillRon.Build.cs">
+      <Filter>Source\LAB05_SebRodVillRon</Filter>
+    </None>
+    <ClCompile Include="..\..\Source\LAB05_SebRodVillRon\LAB05_SebRodVillRon.cpp">
+      <Filter>Source\LAB05_SebRodVillRon</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\LAB05_SebRodVillRon\LAB05_SebRodVillRon.h">
+      <Filter>Source\LAB05_SebRodVillRon</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\LAB05_SebRodVillRon\LAB05_SebRodVillRonGameMode.cpp">
+      <Filter>Source\LAB05_SebRodVillRon</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\LAB05_SebRodVillRon\LAB05_SebRodVillRonGameMode.h">
+      <Filter>Source\LAB05_SebRodVillRon</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\LAB05_SebRodVillRon\LAB05_SebRodVillRonPawn.cpp">
+      <Filter>Source\LAB05_SebRodVillRon</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\LAB05_SebRodVillRon\LAB05_SebRodVillRonPawn.h">
+      <Filter>Source\LAB05_SebRodVillRon</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\LAB05_SebRodVillRon\LAB05_SebRodVillRonProjectile.cpp">
+      <Filter>Source\LAB05_SebRodVillRon</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\LAB05_SebRodVillRon\LAB05_SebRodVillRonProjectile.h">
+      <Filter>Source\LAB05_SebRodVillRon</Filter>
+    </ClInclude>
+    <Filter Include="Source\LAB05_SebRodVillRon\Private">
+      <UniqueIdentifier>{3F110801-DECB-4192-96DC-3AA7CE389D19}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\LAB05_SebRodVillRon\Private\Bloque.cpp">
+      <Filter>Source\LAB05_SebRodVillRon\Private</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\LAB05_SebRodVillRon\Private\Enemigo.cpp">
+      <Filter>Source\LAB05_SebRodVillRon\Private</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\LAB05_SebRodVillRon\Private\EscenarioFacade.cpp">
+      <Filter>Source\LAB05_SebRodVillRon\Private</Filter>
+    </ClCompile>
+    <Filter Include="Source\LAB05_SebRodVillRon\Public">
+      <UniqueIdentifier>{BA86F484-F6A0-41DB-B4A0-03584F26DBA9}</UniqueIdentifier>
+    </Filter>
+    <ClInclude Include="..\..\Source\LAB05_SebRodVillRon\Public\Bloque.h">
+      <Filter>Source\LAB05_SebRodVillRon\Public</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\LAB05_SebRodVillRon\Public\Enemigo.h">
+      <Filter>Source\LAB05_SebRodVillRon\Public</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\LAB05_SebRodVillRon\Public\EscenarioFacade.h">
+      <Filter>Source\LAB05_SebRodVillRon\Public</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>

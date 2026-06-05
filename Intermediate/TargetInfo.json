@@ -1,0 +1,14 @@
+{
+	"Targets": [
+		{
+			"Name": "LAB05_SebRodVillRon",
+			"Path": "D:\\labcurso\\LAB05_SebRodVillRon\\Source\\LAB05_SebRodVillRon.Target.cs",
+			"Type": "Game"
+		},
+		{
+			"Name": "LAB05_SebRodVillRonEditor",
+			"Path": "D:\\labcurso\\LAB05_SebRodVillRon\\Source\\LAB05_SebRodVillRonEditor.Target.cs",
+			"Type": "Editor"
+		}
+	]
+}

@@ -1,0 +1,5 @@
+D:\labcurso\LAB05_SebRodVillRon\Intermediate\Build\Win64\UE4Editor\Development\LAB05_SebRodVillRon\Definitions.LAB05_SebRodVillRon.h
+C:\Program Files\Epic Games\UE_4.27\Engine\Source\Runtime\CoreUObject\Public\UObject/GeneratedCppIncludes.h
+C:\Program Files\Epic Games\UE_4.27\Engine\Source\Runtime\CoreUObject\Public\UObject/MetaData.h
+D:\labcurso\LAB05_SebRodVillRon\Source\LAB05_SebRodVillRon/Public/Enemigo.h
+D:\labcurso\LAB05_SebRodVillRon\Intermediate\Build\Win64\UE4Editor\Inc\LAB05_SebRodVillRon\Enemigo.generated.h

@@ -1,0 +1,11 @@
+D:\labcurso\LAB05_SebRodVillRon\Intermediate\Build\Win64\UE4Editor\Development\LAB05_SebRodVillRon\Definitions.LAB05_SebRodVillRon.h
+C:\Program Files\Epic Games\UE_4.27\Engine\Source\Runtime\CoreUObject\Public\UObject/GeneratedCppIncludes.h
+C:\Program Files\Epic Games\UE_4.27\Engine\Source\Runtime\CoreUObject\Public\UObject/MetaData.h
+D:\labcurso\LAB05_SebRodVillRon\Source\LAB05_SebRodVillRon/LAB05_SebRodVillRonPawn.h
+C:\Program Files\Epic Games\UE_4.27\Engine\Source\Runtime\Engine\Classes\GameFramework/Character.h
+C:\Program Files\Epic Games\UE_4.27\Engine\Source\Runtime\Engine\Classes\GameFramework/CharacterMovementReplication.h
+C:\Program Files\Epic Games\UE_4.27\Engine\Intermediate\Build\Win64\UE4Editor\Inc\Engine\CharacterMovementReplication.generated.h
+C:\Program Files\Epic Games\UE_4.27\Engine\Source\Runtime\Engine\Classes\GameFramework/RootMotionSource.h
+C:\Program Files\Epic Games\UE_4.27\Engine\Intermediate\Build\Win64\UE4Editor\Inc\Engine\RootMotionSource.generated.h
+C:\Program Files\Epic Games\UE_4.27\Engine\Intermediate\Build\Win64\UE4Editor\Inc\Engine\Character.generated.h
+D:\labcurso\LAB05_SebRodVillRon\Intermediate\Build\Win64\UE4Editor\Inc\LAB05_SebRodVillRon\LAB05_SebRodVillRonPawn.generated.h
