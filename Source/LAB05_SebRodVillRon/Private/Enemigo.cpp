@@ -10,6 +10,7 @@ AEnemigo::AEnemigo()
 	MallaEnemigo = CreateDefaultSubobject<UStaticMeshComponent>(TEXT("MallaEnemigo"));
 	RootComponent = MallaEnemigo;
 
+
 	MallaEnemigo->SetCollisionEnabled(ECollisionEnabled::QueryAndPhysics);
 	MallaEnemigo->SetCollisionResponseToAllChannels(ECR_Block);
 
